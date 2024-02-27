@@ -1,2 +1,2 @@
-<h2>Planning<h2>
+# Planning
 Excalidraw (https://excalidraw.com/)
